@@ -34,7 +34,7 @@
     <div class="page-head">
       <div class="container">
         <h1>Echo Protocol – Privacy Policy</h1>
-        <p class="meta"><strong>Effective date:</strong> November 18, 2026</p>
+        <p class="meta"><strong>Effective date:</strong> November 30, 2026</p>
       </div>
     </div>
 
@@ -69,6 +69,7 @@
         <li>When you finish, the game sends your time with that ID.</li>
         <li>If you watch a rewarded ad during a level, the game tells the server when it opened and closed and whether you got the reward, so the time spent in the ad isn't counted against you. Google's ad service also confirms to our server that the ad was watched to the end, using an ID the game creates for that ad view.</li>
         <li>On iPhone and iPad, the game also creates a security key on your device with Apple's App Attest, so the server can confirm the time came from the real game. The key doesn't include your name or contact details.</li>
+        <li>On Android, the game asks Google Play's Play Integrity service for a one-time token each time it sends a finished time. Our server checks it with Google to confirm the time came from the real game, installed from Google Play, on a genuine Android device. Google processes device information for this under its own privacy policy. If no token is available, the time is sent without one and may not appear on the leaderboard.</li>
       </ul>
       <p>Our server records the IP address each finished time is sent from, together with that time, to detect cheating and fraud. We do this based on our legitimate interest in keeping the leaderboard fair and preventing fraud. These records are deleted after 90 days. When the game signs in or starts a level, the server also uses your IP address briefly to limit how often this can be done; it is only held in memory and never stored.</p>
       <p>A guest's times are not shown on the public leaderboard. If you later sign in (<a href="#leaderboard">section 2</a>), your guest times move to your account. The ads in the game work the same either way; see <a href="#ads">section 3</a> for what Google receives.</p>
@@ -157,7 +158,7 @@
       <p>Ad information (<a href="#ads">section 3</a>) is collected and processed by Google under its own privacy policy, not on the game's server.</p>
       <p>The game is built with the Unity engine. Unity may receive basic, anonymous technical information about the device (such as the device model and operating system version) to keep the engine working well. This information does not identify you. See <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">Unity's Privacy Policy</a>.</p>
       <p>Sign in with Apple and the App Store are provided by Apple. See <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple's Privacy Policy</a>.</p>
-      <p>Google sign-in and Google Play are provided by Google. See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</p>
+      <p>Google sign-in, Google Play and Play Integrity are provided by Google. See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</p>
 
       <h2 id="retention">7. How long information is kept</h2>
       <p>Your account information is kept for as long as your account exists. If you sign out, your account stays on the server so you can sign in again later; your progress on the device is kept too, and the game starts a new guest account.</p>
@@ -171,7 +172,8 @@
       <ul>
         <li>your Apple user ID or Google account ID, email, nickname, leaderboard look, records of the items your account owns, and all your times with the IP addresses they were sent from, from the server and the leaderboard;</li>
         <li>on iPhone and iPad, the game's link to your Apple sign-in (it is revoked with Apple);</li>
-        <li>the game's security key for your account and your level progress (stars and best times) stored on your device.</li>
+        <li>on iPhone and iPad, the game's security key for your account;</li>
+        <li>your level progress (stars and best times) stored on your device.</li>
       </ul>
       <p>Your settings, tutorial hints, privacy choices and purchases stay on the device.</p>
       <p>You can also stop the game's use of Sign in with Apple from your iPhone or iPad: <span class="path">Settings › [your name] › Sign-In &amp; Security › Sign in with Apple › Echo Protocol › Stop Using Apple ID</span>. The game then signs you out the next time it starts.</p>
