@@ -34,14 +34,14 @@
     <div class="page-head">
       <div class="container">
         <h1>Echo Protocol – Privacy Policy</h1>
-        <p class="meta"><strong>Effective date:</strong> November 30, 2026</p>
+        <p class="meta"><strong>Effective date:</strong> December 16, 2026</p>
       </div>
     </div>
 
     <article class="container prose">
       <p>Echo Protocol (“the game”) is a puzzle game for iPhone, iPad and Android made by Dai Games, Inc. This policy explains what information the game uses, why, and how you can delete it.</p>
 
-      <p class="callout">The short version: <strong>you can play the whole game without signing in.</strong> The game gives every player a guest account, a random ID without your name, email or contact details, so finished times can be checked for cheating. The game shows ads from Google AdMob, which receives device information to show and measure ads; you can choose whether ads are personalised. Optional in-app purchases are paid through Apple or Google Play, and we never see your payment details. Signing in is only needed for the online leaderboard, and you can delete that account at any time from inside the game.</p>
+      <p class="callout">The short version: <strong>you can play the whole game without signing in.</strong> The game gives every player a guest account, a random ID without your name, email or contact details, so finished times can be checked for cheating. The game shows ads from Google AdMob, which receives device information to show and measure ads; you can choose whether ads are personalised. Optional purchases (one-time unlocks, Revives and the monthly No Ads subscription) are paid through Apple or Google Play, and we never see your payment details. Reminders to play are optional and are scheduled on your device only. Signing in is only needed for the online leaderboard, and you can delete that account at any time from inside the game.</p>
 
       <nav class="toc" aria-labelledby="toc-title">
         <h2 id="toc-title">Contents</h2>
@@ -50,6 +50,7 @@
           <li><a href="#leaderboard">Signing in for the leaderboard</a></li>
           <li><a href="#ads">Ads (Google AdMob)</a></li>
           <li><a href="#purchases">In-app purchases</a></li>
+          <li><a href="#notifications">Notifications</a></li>
           <li><a href="#dont-do">What we don't do</a></li>
           <li><a href="#storage">Where the information is stored</a></li>
           <li><a href="#retention">How long information is kept</a></li>
@@ -62,16 +63,14 @@
       </nav>
 
       <h2 id="without-account">1. Playing without signing in</h2>
-      <p>Your best times, stars, completed tutorials and sound settings are stored <strong>on your device</strong> and removed when you delete the game. Items you buy are unlocked on your device and can be restored from the store (<a href="#purchases">section 4</a>).</p>
-      <p>The first time the game starts, it creates a <strong>guest account</strong> on our server. It is a random ID that doesn't include your name, email or contact details, and the server's login tokens for it are kept on your device. The game uses it to check finished times for cheating, for every player, signed in or not:</p>
+      <p>Your best times, stars, completed tutorials and settings are stored <strong>on your device</strong> and removed when you delete the game. The device also keeps your purchases and their status; one-time unlocks and No Ads can be restored from the store (<a href="#purchases">section 4</a>).</p>
+      <p>The first time the game starts, it creates a <strong>guest account</strong> on our server. It is a random ID that doesn't include your name, email or contact details. The game uses it to check finished times for cheating, for every player, signed in or not:</p>
       <ul>
-        <li>When you start a level, the game tells the server which level and whether you play on iPhone/iPad or Android, and the server returns an ID for that attempt.</li>
-        <li>When you finish, the game sends your time with that ID.</li>
-        <li>If you watch a rewarded ad during a level, the game tells the server when it opened and closed and whether you got the reward, so the time spent in the ad isn't counted against you. Google's ad service also confirms to our server that the ad was watched to the end, using an ID the game creates for that ad view.</li>
-        <li>On iPhone and iPad, the game also creates a security key on your device with Apple's App Attest, so the server can confirm the time came from the real game. The key doesn't include your name or contact details.</li>
-        <li>On Android, the game asks Google Play's Play Integrity service for a one-time token each time it sends a finished time. Our server checks it with Google to confirm the time came from the real game, installed from Google Play, on a genuine Android device. Google processes device information for this under its own privacy policy. If no token is available, the time is sent without one and may not appear on the leaderboard.</li>
+        <li>The game sends our server the level, whether you play on iPhone/iPad or Android, your time, and when ads or the Revive offer were shown during the level, so time spent in them isn't counted against you. For rewarded ads, Google also confirms to our server that the ad was watched.</li>
+        <li>If you buy a Revive during a level, the game sends proof of the purchase from Apple or Google (the product, a transaction ID and the purchase date). The server checks it with Apple or Google and records the transaction ID with that level and your account, so one purchase is only counted once.</li>
+        <li>Apple's App Attest (iPhone and iPad) and Google Play Integrity (Android) help confirm that the time came from the real game. App Attest creates a security key on your device that doesn't include your name or contact details; Google processes device information for Play Integrity under its own privacy policy.</li>
       </ul>
-      <p>Our server records the IP address each finished time is sent from, together with that time, to detect cheating and fraud. We do this based on our legitimate interest in keeping the leaderboard fair and preventing fraud. These records are deleted after 90 days. When the game signs in or starts a level, the server also uses your IP address briefly to limit how often this can be done; it is only held in memory and never stored.</p>
+      <p>Our server records the IP address each finished time is sent from, together with that time, to detect cheating and fraud. We do this based on our legitimate interest in keeping the leaderboard fair and preventing fraud. These records are deleted after 90 days. The server also uses your IP address briefly to protect the service from abuse; it is only held in memory and never stored.</p>
       <p>A guest's times are not shown on the public leaderboard. If you later sign in (<a href="#leaderboard">section 2</a>), your guest times move to your account. The ads in the game work the same either way; see <a href="#ads">section 3</a> for what Google receives.</p>
 
       <h2 id="leaderboard">2. Signing in for the leaderboard</h2>
@@ -119,10 +118,10 @@
 
       <p>The game does <strong>not</strong> ask Apple for your name, or Google for your name or profile photo, and the game itself does not collect your location, contacts, photos, microphone, camera or any other personal information.</p>
       <p>Your nickname, best times and leaderboard look are <strong>public</strong>: anyone who opens the leaderboard in the game can see them. The supporter badge shows that you bought it to support the game.</p>
-      <p>When you sign in, Apple or Google gives the game a short-lived sign-in token. The game sends it once to our server to confirm your sign-in, and the server then gives the game its own login tokens. These tokens are kept on your device so you stay signed in.</p>
+      <p>Your sign-in is kept on your device so you stay signed in.</p>
 
       <h2 id="ads">3. Ads (Google AdMob)</h2>
-      <p>The game shows ads from Google AdMob: a full-screen ad between some levels, a banner at the bottom of the leaderboard, and rewarded ads that only play when you choose them (Revive, Heal and Extra Bullet).</p>
+      <p>The game shows ads from Google AdMob: full-screen ads between some levels, a banner on some screens, and rewarded ads you choose to watch for an in-game reward. Revive is not an ad; it is a purchase (<a href="#purchases">section 4</a>).</p>
       <p>To show and measure ads, Google's ad software in the game receives information such as your IP address, device model, operating system and app version, an approximate location worked out from your IP address, how you interact with ads, and diagnostic data. On iPhone and iPad, it only receives your device's advertising identifier (IDFA) if you allow tracking. On Android, it receives your device's advertising ID unless you have deleted it in your Android settings.</p>
       <p>You decide how your information is used for ads:</p>
       <ul>
@@ -132,67 +131,78 @@
         <li><strong>Android advertising ID:</strong> you can delete or reset it at any time in your Android settings, usually under <span class="path">Settings › Privacy › Ads</span> or <span class="path">Settings › Google › Ads</span>. Once deleted, it is not shared.</li>
       </ul>
       <p>If you decline, the game still shows ads, but they are not personalised.</p>
-      <p>If you buy Remove Ads, the Premium Bundle or the All-In-One Bundle, the game shows no ads at all, including the leaderboard banner, and you get rewarded-ad rewards (Revive, Heal and Extra Bullet) without watching an ad (<a href="#purchases">section 4</a>).</p>
+      <p>While your No Ads subscription is active, the game shows no ads at all, including banners, and gives rewarded-ad rewards without an ad (<a href="#purchases">section 4</a>). When the subscription ends, ads come back.</p>
       <p>We don't receive any personal information about you from Google. Apart from the rewarded-ad confirmation in <a href="#without-account">section 1</a>, we only receive total numbers, such as how many ads were shown.</p>
       <p>See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>, <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">how Google uses information from apps that use its services</a> and <a href="https://myadcenter.google.com" target="_blank" rel="noopener">Google's ad settings</a>.</p>
 
       <h2 id="purchases">4. In-app purchases</h2>
-      <p>The game sells optional one-time unlocks, such as Remove Ads, skins, cosmetics and bundles. There are no subscriptions.</p>
+      <p>The game sells three kinds of optional purchases:</p>
+      <ul>
+        <li><strong>One-time unlocks</strong> that are yours to keep, such as skins, cosmetics, the supporter badge and bundles.</li>
+        <li><strong>Revive</strong>, which lets you continue a lost level once. Your first Revive is free; after that, each Revive is a single purchase that is used up when you revive.</li>
+        <li><strong>No Ads</strong>, a monthly subscription that renews automatically until you cancel it (<a href="#ads">section 3</a>).</li>
+      </ul>
       <p>Every purchase is paid through Apple's App Store on iPhone or iPad, or Google Play on Android. Apple or Google processes the payment, and <strong>we never receive your card details, billing address or Apple or Google Account information.</strong></p>
       <p>To unlock what you bought, the game receives transaction details from Apple or Google, such as the product, a transaction ID and the purchase date. These are checked and kept on your device. The game uses Unity's In-App Purchasing software to talk to the store, so Unity may process these transaction details too; see <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">Unity's Privacy Policy</a>.</p>
-      <p>If you are signed in and own an item that changes your leaderboard look (nickname colour, frame or supporter badge, including ones that come in a bundle), the game sends the store's proof of that purchase to our server: Apple's signed transaction or Google's purchase token, which include the product, a transaction ID and the purchase date. The server checks it with Apple or Google and records which of these items your account owns. The game also sends the look you chose, so it can be shown on the leaderboard (<a href="#leaderboard">section 2</a>).</p>
-      <p>Your purchases belong to your Apple or Google Account, so you can get them back on a new device or after reinstalling. On iPhone and iPad, use <span class="path">Restore Purchases</span> in the game; on Android, they are restored automatically when the game starts.</p>
+      <p><strong>No Ads subscription:</strong> each time the game starts, it asks Apple or Google whether your subscription is active. The game saves its status on your device so No Ads also works offline for a short time. It belongs to your Apple or Google Account, so it works on your other devices signed in with the same account. You can manage or cancel it in the game's store, in <span class="path">iPhone or iPad Settings › [your name] › Subscriptions</span>, or in <span class="path">Google Play › Payments &amp; subscriptions › Subscriptions</span>.</p>
+      <p><strong>Revive:</strong> if you buy a Revive while a level is in progress, the game sends the store's proof of that purchase to our server so the time spent paying isn't counted against you (<a href="#without-account">section 1</a>).</p>
+      <p><strong>Leaderboard look:</strong> if you are signed in and own an item that changes your leaderboard look (nickname colour, frame or supporter badge, including ones that come in a bundle), the game sends proof of the purchase from Apple or Google (the product, a transaction ID and the purchase date) to our server. The server checks it with Apple or Google and records which of these items your account owns. The game also sends the look you chose, so it can be shown on the leaderboard (<a href="#leaderboard">section 2</a>). Other purchases are not sent for this.</p>
+      <p>One-time unlocks and the No Ads subscription belong to your Apple or Google Account, so you get them back on a new device or after reinstalling: the game checks with the store when it starts, and you can also use <span class="path">Restore Purchases</span> in the game's store. Revives you bought but haven't used are kept on your device only and can't be restored after you delete the game.</p>
       <p>Refunds are handled by the store: Apple at <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener">reportaproblem.apple.com</a>, and Google Play through <a href="https://support.google.com/googleplay/answer/2479637" target="_blank" rel="noopener">Google Play's refund process</a>.</p>
 
-      <h2 id="dont-do">5. What we don't do</h2>
+      <h2 id="notifications">5. Notifications</h2>
+      <p>The game can send you occasional reminders to play. They are created and scheduled <strong>on your device</strong>; no push token or notification information is sent to our server or to any other company. The game asks for permission first (on Android 12 or earlier, Android doesn't ask), and you can turn them off at any time in your device's notification settings.</p>
+
+      <h2 id="dont-do">6. What we don't do</h2>
       <ul>
         <li>No ad tracking on Apple devices unless you allow it in Apple's tracking popup.</li>
         <li>No selling or renting of your information. The only "sharing" is the ad information Google receives (<a href="#ads">section 3</a>), which US users can opt out of.</li>
-        <li>No third-party analytics tools; Google AdMob (<a href="#ads">section 3</a>) is the only third party that receives data for ads.</li>
+        <li>No third-party analytics tools that track how you play; Unity and Google only receive technical diagnostic data (<a href="#ads">section 3</a> and <a href="#storage">section 7</a>), and Google AdMob (<a href="#ads">section 3</a>) is the only third party that receives data for ads.</li>
         <li>No access to your payment information; Apple and Google Play handle all payments (<a href="#purchases">section 4</a>).</li>
+        <li>No push notification services; reminders are scheduled on your device (<a href="#notifications">section 5</a>).</li>
       </ul>
 
-      <h2 id="storage">6. Where the information is stored</h2>
-      <p>Account information (the guest account ID, its level attempts and times with the IP addresses they were sent from, and once you sign in your Apple user ID or Google account ID, email, nickname, best times, leaderboard look and records of the leaderboard items your account owns) is stored on the game's server, which is hosted by a cloud hosting provider. All communication between the game and the server is encrypted with HTTPS.</p>
+      <h2 id="storage">7. Where the information is stored</h2>
+      <p>Account information (the guest account ID, its level attempts and times with the IP addresses they were sent from, records of Revive purchases used during level attempts, and once you sign in your Apple user ID or Google account ID, email, nickname, best times, leaderboard look and records of the leaderboard items your account owns) is stored on the game's server, which is hosted by a cloud hosting provider. All communication between the game and the server is encrypted with HTTPS.</p>
       <p>The hosting provider may log basic technical information, such as IP addresses, to run and secure its service.</p>
       <p>Ad information (<a href="#ads">section 3</a>) is collected and processed by Google under its own privacy policy, not on the game's server.</p>
       <p>The game is built with the Unity engine. Unity may receive basic, anonymous technical information about the device (such as the device model and operating system version) to keep the engine working well. This information does not identify you. See <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">Unity's Privacy Policy</a>.</p>
       <p>Sign in with Apple and the App Store are provided by Apple. See <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple's Privacy Policy</a>.</p>
       <p>Google sign-in, Google Play and Play Integrity are provided by Google. See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</p>
 
-      <h2 id="retention">7. How long information is kept</h2>
+      <h2 id="retention">8. How long information is kept</h2>
       <p>Your account information is kept for as long as your account exists. If you sign out, your account stays on the server so you can sign in again later; your progress on the device is kept too, and the game starts a new guest account.</p>
-      <p>Guest accounts that haven't been used for 12 months are deleted automatically, with their times. If you delete the game without signing in, the device loses its link to the guest account, which doesn't include your name or contact details, and it is deleted after those 12 months.</p>
-      <p>IP addresses recorded with finished times are deleted after 90 days, for every player. IP addresses used to limit how often the server can be called are only held in memory for a short time. The hosting provider keeps its own logs according to its own retention rules.</p>
+      <p>Records of Revive purchases used during level attempts are kept with your account and deleted with it.</p>
+      <p>Guest accounts that haven't been used for 12 months are deleted automatically, with their times and Revive purchase records. If you delete the game without signing in, the device loses its link to the guest account, which doesn't include your name or contact details, and it is deleted after those 12 months.</p>
+      <p>IP addresses recorded with finished times are deleted after 90 days, for every player. IP addresses used to protect the service from abuse are only held in memory for a short time. The hosting provider keeps its own logs according to its own retention rules.</p>
       <p>Ad information is kept by Google according to its own retention rules.</p>
 
-      <h2 id="delete">8. Deleting your account</h2>
+      <h2 id="delete">9. Deleting your account</h2>
       <p>You can delete your account at any time inside the game: <span class="path">Settings › DELETE ACCOUNT</span>.</p>
       <p>This permanently deletes, right away:</p>
       <ul>
-        <li>your Apple user ID or Google account ID, email, nickname, leaderboard look, records of the items your account owns, and all your times with the IP addresses they were sent from, from the server and the leaderboard;</li>
+        <li>your Apple user ID or Google account ID, email, nickname, leaderboard look, records of the items your account owns, records of Revive purchases used during your level attempts, and all your times with the IP addresses they were sent from, and the security data linked to your account, from the server and the leaderboard;</li>
         <li>on iPhone and iPad, the game's link to your Apple sign-in (it is revoked with Apple);</li>
-        <li>on iPhone and iPad, the game's security key for your account;</li>
         <li>your level progress (stars and best times) stored on your device.</li>
       </ul>
-      <p>Your settings, tutorial hints, privacy choices and purchases stay on the device.</p>
+      <p>Your settings, tutorial hints, privacy choices, purchases and their status stay on the device.</p>
       <p>You can also stop the game's use of Sign in with Apple from your iPhone or iPad: <span class="path">Settings › [your name] › Sign-In &amp; Security › Sign in with Apple › Echo Protocol › Stop Using Apple ID</span>. The game then signs you out the next time it starts.</p>
       <p>On Android, you can also remove the game's access to your Google Account at <a href="https://myaccount.google.com/connections" target="_blank" rel="noopener">myaccount.google.com/connections</a>.</p>
-      <p>Deleting your account does not cancel or refund your purchases. They stay with your Apple or Google Account and can be restored (<a href="#purchases">section 4</a>).</p>
-      <p>If you can't open the game, email us (address below) and we will delete your account by hand.</p>
-      <p>If you never signed in, there is no Delete Account button. Guest accounts aren't linked to your name or contact details, and the game doesn't show the guest ID, so we can't tell which guest account is yours and can't delete one on request. Guest accounts are deleted automatically after 12 months without use, and the IP addresses recorded with their times after 90 days (<a href="#retention">section 7</a>). If you sign in, your guest times move to your account and are deleted with it.</p>
+      <p>Deleting your account does not cancel or refund your purchases. They stay with your Apple or Google Account and can be restored (<a href="#purchases">section 4</a>). It also doesn't cancel your No Ads subscription; cancel it in your Apple or Google Play subscription settings (<a href="#purchases">section 4</a>).</p>
+      <p>If you can't open the game, email us (address below) with your nickname and we will delete your account by hand once you show it is yours: either send the email from the address on your account, or include a receipt for a purchase made in the game.</p>
+      <p>If you never signed in, there is no Delete Account button. Guest accounts aren't linked to your name or contact details, and the game doesn't show the guest ID, so we can't tell which guest account is yours and can't delete one on request. Guest accounts are deleted automatically after 12 months without use, and the IP addresses recorded with their times after 90 days (<a href="#retention">section 8</a>). If you sign in, your guest times move to your account and are deleted with it.</p>
       <p>Deleting your account does not affect information Google holds for ads; use <span class="path">Settings › Terms &amp; Privacy › Privacy Choices</span>, Apple's tracking setting, your Android advertising ID setting or Google's own tools for that.</p>
 
-      <h2 id="children">9. Children</h2>
-      <p>The game is not directed at children under 13, and we do not knowingly collect personal information from them. Without signing in we receive no name, email or contact details (the guest account is only a random ID, see <a href="#without-account">section 1</a>), though Google AdMob still receives device information to show ads (<a href="#ads">section 3</a>). Our server also keeps the IP addresses finished times are sent from for 90 days. If you believe a child under 13 has created an account, contact us and we will delete it. Parents can control purchases with Apple's Screen Time and Ask to Buy settings, or with Google Play's purchase approvals and Family Link.</p>
+      <h2 id="children">10. Children</h2>
+      <p>The game is not directed at children under 13, and we do not knowingly collect personal information from them. Without signing in we receive no name, email or contact details (the guest account is only a random ID, see <a href="#without-account">section 1</a>), though Google AdMob still receives device information to show ads (<a href="#ads">section 3</a>). If you believe a child under 13 has created an account, contact us and we will delete it. Parents can control purchases with Apple's Screen Time and Ask to Buy settings, or with Google Play's purchase approvals and Family Link.</p>
 
-      <h2 id="rights">10. Your rights</h2>
+      <h2 id="rights">11. Your rights</h2>
       <p>Depending on where you live (for example under the GDPR in the EU/UK or the CCPA in California), you may have the right to access, correct, export or delete your information, and to object to its use. You can delete everything yourself from the game (if you signed in), or email us for any other request. We will answer within 30 days. For information used for ads, use <span class="path">Settings › Terms &amp; Privacy › Privacy Choices</span>, Apple's tracking setting, your Android advertising ID setting, or contact Google.</p>
 
-      <h2 id="changes">11. Changes to this policy</h2>
-      <p>If this policy changes, the new version will be published on this page with a new effective date. Important changes will also be mentioned in the game's App Store and Google Play release notes.</p>
+      <h2 id="changes">12. Changes to this policy</h2>
+      <p>If this policy changes, the new version will be published on this page with a new effective date. Important changes may also be mentioned in the game's App Store and Google Play release notes.</p>
 
-      <h2 id="contact">12. Contact</h2>
+      <h2 id="contact">13. Contact</h2>
       <p>Dai Games, Inc.<br>
         Email: <a href="mailto:support@daigames.dev">support@daigames.dev</a></p>
 
