@@ -142,10 +142,39 @@ h2 { font-size: clamp(1.9rem, 3.6vw, 2.6rem); letter-spacing: -.01em; }
 .hero-lede { margin-top: 22px; max-width: 46ch; font-size: 1.15rem; color: var(--on-dark-muted); }
 .hero-actions { margin-top: 34px; display: flex; flex-wrap: wrap; gap: 12px; }
 .hero-logo { justify-self: center; width: min(440px, 100%); }
-.hero-logo img { width: 100%; height: auto; }
-.hero-copy, .hero-logo { animation: fade .7s ease-out both; }
-.hero-logo { animation-delay: .15s; }
+.hero-copy { animation: fade .7s ease-out both; }
 @keyframes fade { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+
+/* ---------- Hero logo, same motion as the game's splash (DaiSplash.cs) ---------- */
+/* Progress from 0 to 1: the D's slide, and A and I coming out from behind it. */
+@property --slide { syntax: "<number>"; inherits: true; initial-value: 1; }
+@property --out { syntax: "<number>"; inherits: false; initial-value: 1; }
+.logo {
+  --ease-out: cubic-bezier(.333, 1, .667, 1);
+  /* How far the D still is from its place; it starts at the logo's center. */
+  --d-x: calc(138.6px * (1 - var(--slide)));
+  --d-y: calc(34.5px * (1 - var(--slide)));
+  display: block; width: 100%; height: auto; overflow: visible; fill: var(--yellow);
+  animation: logo-slide .5s cubic-bezier(.333, 0, .667, 1) .85s both;
+}
+.logo-d { translate: var(--d-x) var(--d-y); transform-origin: 91.4px 121.5px; animation: logo-turn .8s var(--ease-out) both; }
+.logo-outline { transform-origin: 91.4px 121.5px; animation: logo-outline .6s var(--ease-out) .2s both; }
+.logo-swirl { transform-origin: 86.9px 120.7px; animation: logo-swirl .8s var(--ease-out) both, logo-show .3s linear both; }
+.logo-a, .logo-i { translate: calc((var(--behind) + var(--d-x)) * (1 - var(--out))) calc((1px + var(--d-y)) * (1 - var(--out))); }
+.logo-a { --behind: -164.1px; animation: logo-out .55s var(--ease-out) .95s both, logo-show .2s linear .95s both; }
+.logo-i { --behind: -309.4px; animation: logo-out .55s var(--ease-out) 1.05s both, logo-show .2s linear 1.05s both; }
+.logo-games { animation: logo-rise .35s var(--ease-out) 1.55s both; }
+.logo-games:nth-of-type(4) { animation-delay: 1.62s; }
+.logo-games:nth-of-type(5) { animation-delay: 1.69s; }
+.logo-games:nth-of-type(6) { animation-delay: 1.76s; }
+.logo-games:nth-of-type(7) { animation-delay: 1.83s; }
+@keyframes logo-slide { from { --slide: 0; } to { --slide: 1; } }
+@keyframes logo-out { from { --out: 0; } to { --out: 1; } }
+@keyframes logo-turn { from { rotate: 360deg; } to { rotate: 0deg; } }
+@keyframes logo-swirl { from { rotate: 540deg; scale: .3; } to { rotate: 0deg; scale: 1; } }
+@keyframes logo-outline { from { opacity: 0; scale: 1.15; } to { opacity: 1; scale: 1; } }
+@keyframes logo-show { from { opacity: 0; } to { opacity: 1; } }
+@keyframes logo-rise { from { opacity: 0; translate: 0 14px; } to { opacity: 1; translate: 0 0; } }
 
 /* ---------- About ---------- */
 .about-grid {
@@ -337,5 +366,5 @@ h2 { font-size: clamp(1.9rem, 3.6vw, 2.6rem); letter-spacing: -.01em; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .hero-copy, .hero-logo { animation: none; }
+  .hero-copy, .logo, .logo * { animation: none; }
 }
