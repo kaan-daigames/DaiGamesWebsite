@@ -42,25 +42,14 @@
     return a;
   }
 
-  if (!games.length) {
-    var empty = el("div", "empty");
-    var slot = el("div", "empty-slot");
-    slot.setAttribute("aria-hidden", "true");
-    var mark = el("img");
-    mark.src = "favicon.svg";
-    mark.alt = "";
-    slot.appendChild(mark);
-    empty.appendChild(slot);
-
-    var copy = el("div", "empty-copy");
-    copy.appendChild(el("h3", null, "Our first game is on the way"));
-    copy.appendChild(el("p", null, "We're hard at work on it. When it launches, you'll find it right here with links to download it."));
-    var follow = el("a", "empty-link", "Get in touch for updates");
-    follow.href = "#contact";
-    copy.appendChild(follow);
-    empty.appendChild(copy);
-    list.appendChild(empty);
-    return;
+  function storeBadge(href, src, alt) {
+    var a = storeLink(href);
+    a.className = "store-badge";
+    var img = el("img");
+    img.src = src;
+    img.alt = alt;
+    a.appendChild(img);
+    return a;
   }
 
   var ul = el("ul", "game-grid");
@@ -78,12 +67,31 @@
     if (g.released) body.appendChild(el("p", "game-meta", "Released " + g.released));
     if (g.tagline) body.appendChild(el("p", "game-tagline", g.tagline));
     var links = el("div", "game-links");
-    if (g.appStore) links.appendChild(storeLink(g.appStore, "App Store"));
-    if (g.googlePlay) links.appendChild(storeLink(g.googlePlay, "Google Play"));
+    if (g.appStore) links.appendChild(storeBadge(g.appStore, "assets/games/Download_on_the_App_Store_Badge.svg", "Download on the App Store"));
+    if (g.googlePlay) links.appendChild(storeBadge(g.googlePlay, "assets/games/Get_it_on_Google_Play_Badge.svg", "Get it on Google Play"));
     if (g.website) links.appendChild(storeLink(g.website, "Website"));
     if (links.children.length) body.appendChild(links);
     li.appendChild(body);
     ul.appendChild(li);
   });
   list.appendChild(ul);
+
+  // Panel for the next game, shown under the released ones
+  var empty = el("div", "empty");
+  var slot = el("div", "empty-slot");
+  slot.setAttribute("aria-hidden", "true");
+  var mark = el("img");
+  mark.src = "favicon.svg";
+  mark.alt = "";
+  slot.appendChild(mark);
+  empty.appendChild(slot);
+
+  var copy = el("div", "empty-copy");
+  copy.appendChild(el("h3", null, "Our second game is on the way"));
+  copy.appendChild(el("p", null, "We're hard at work on it. When it launches, you'll find it right here with links to download it."));
+  var follow = el("a", "empty-link", "Get in touch for updates");
+  follow.href = "#contact";
+  copy.appendChild(follow);
+  empty.appendChild(copy);
+  list.appendChild(empty);
 })();

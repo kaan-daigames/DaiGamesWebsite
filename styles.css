@@ -212,20 +212,21 @@ h2 { font-size: clamp(1.9rem, 3.6vw, 2.6rem); letter-spacing: -.01em; }
 .empty-copy p { color: var(--muted); max-width: 56ch; }
 .empty-link { display: inline-block; margin-top: 14px; font-weight: 700; text-underline-offset: 4px; text-decoration-thickness: 2px; text-decoration-color: var(--yellow); }
 
+.game-list { display: grid; gap: clamp(16px, 2.5vw, 24px); }
 .game-grid {
   list-style: none; margin: 0; padding: 0;
-  display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
-  gap: clamp(16px, 2.5vw, 24px);
+  display: grid; gap: clamp(16px, 2.5vw, 24px);
 }
 .game {
   background: var(--paper);
   border: 1px solid var(--line);
   border-radius: var(--radius);
-  overflow: hidden;
-  display: flex; flex-direction: column;
+  padding: clamp(24px, 4vw, 40px);
+  display: flex; align-items: center; gap: clamp(20px, 4vw, 40px);
 }
-.game-art { width: 100%; aspect-ratio: 1; object-fit: cover; background: var(--mist); }
-.game-body { padding: 20px 22px 24px; display: grid; gap: 6px; }
+.game-art { flex: none; width: clamp(140px, 20vw, 200px); aspect-ratio: 1; object-fit: cover; background: var(--mist); border-radius: 22%; }
+.game-body { display: grid; gap: 6px; }
+.game-tagline { max-width: 56ch; }
 .game-body h3 { font-size: 1.3rem; }
 .game-meta { font-size: .9rem; color: var(--muted); }
 .game-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
@@ -235,6 +236,7 @@ h2 { font-size: clamp(1.9rem, 3.6vw, 2.6rem); letter-spacing: -.01em; }
   padding: 9px 16px; border-radius: 8px;
 }
 .store-link:hover { background: #2A2A2A; }
+.store-badge img { display: block; height: 40px; width: auto; }
 
 /* ---------- Contact ---------- */
 .contact-intro { margin-top: 24px; max-width: 56ch; color: var(--muted); }
@@ -348,7 +350,7 @@ h2 { font-size: clamp(1.9rem, 3.6vw, 2.6rem); letter-spacing: -.01em; }
   .pillars { grid-template-columns: 1fr; }
   .pillars li, .pillars li + li { padding: 24px 0; border-left: 0; }
   .pillars li + li { border-top: 1px solid var(--line); }
-  .empty { flex-direction: column; align-items: flex-start; }
+  .empty, .game { flex-direction: column; align-items: flex-start; }
   .toc ol { columns: 1; }
   /* Data table becomes stacked rows on phones */
   .data-table thead { position: absolute; left: -9999px; }
